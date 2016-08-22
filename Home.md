@@ -25,8 +25,8 @@ You should run the following steps to  DNA Sample tracking System runs ok:
 4.- Clone project  
 5.- Edit the dataAccess.xml with your credentials  
 6.-  Edit config.properties for  manage email  
-5.- Compile the project  
-6. If you want to use target deploy in the POM.xml you need to configure your application server with the right credentials. If not only you create WAR file and deploy in your application server.  
+7.- Compile the project  
+8. If you want to use target deploy in the POM.xml you need to configure your application server with the right credentials. If not only you create WAR file and deploy in your application server.  
 
 
 
