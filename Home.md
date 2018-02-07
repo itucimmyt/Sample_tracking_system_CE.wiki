@@ -31,17 +31,18 @@ You should follow the steps to run DNA Sample tracking System:
   
 4.- In the project path type in a command line "mvn clean"
 5.- In the project path type in a command line "mvn compile"
-5.- Edit the dataAccess.xml with your mysql credentials
+6.- Edit the dataAccess.xml with your mysql credentials
 	<property name="url" value="jdbc:mysql://localhost:3306/sampletrackingTest">
 		
 	</property>
   	<property name="username" value="User"></property>
         <property name="password" value="Password"></property>
+
 You should modify the properties "username" and "Password". The database schema is assigned by default "sampletrackingTest"  because in the SQL scripts is create that schema. 
  
-6.- Edit config.properties to set up email settings   
-7.- In the project path type in a command line "mvn compile"
-8.- In the project path type in a command line "$mvn package -DskipTests=true" to generate the WAR file
+7.- Edit config.properties to set up email settings   
+8.- In the project path type in a command line "mvn compile"
+9.- In the project path type in a command line "$mvn package -DskipTests=true" to generate the WAR file
    
 Note. If you want to use target deploy in the POM.xml you need to configure your application server with the right credentials. If not, only create WAR file and deploy in your application server.  
 
