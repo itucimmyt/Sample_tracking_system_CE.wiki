@@ -30,8 +30,11 @@ You should follow the steps to run DNA Sample tracking System:
 * mysql -u "User" -p"password" sampletrackingTest < sp_study_template_add.sql
   
 4.- In the project path type in a command line "mvn clean"
+
 5.- In the project path type in a command line "mvn compile"
+
 6.- Edit the dataAccess.xml with your mysql credentials
+
 	<property name="url" value="jdbc:mysql://localhost:3306/sampletrackingTest">
 		
 	</property>
