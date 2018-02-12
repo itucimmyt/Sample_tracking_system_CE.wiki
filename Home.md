@@ -21,7 +21,7 @@ You should follow the steps to run DNA Sample tracking System:
  
 3.- Create user in mysql for application  
 
-4.- Run the following SQL scripts in the next order using command line:  
+4.- Run the following SQL scripts in the next order using command line (Location in the project's path in the folder DB):  
 * mysql -u "User" -p"password" < script_create_schema_test.sql
 * mysql -u "User" -p"password" < script_insert_test.sql  
 * mysql -u "User" -p"password" sampletrackingTest < Insert_sampleID.sql
