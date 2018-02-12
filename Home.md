@@ -16,8 +16,11 @@ Copyright 2013 International Maize and Wheat Improvement Center.
 You should follow the steps to run DNA Sample tracking System:  
 
 1.- Install all tools
-2.- Cloning the project command line "git clone https://github.com/itucimmyt/Sample_tracking_system_CE.git" 
+
+2.- Cloning the project command line "git clone https://github.com/itucimmyt/Sample_tracking_system_CE.git"
+ 
 3.- Create user in mysql for application  
+
 4.- Run the following SQL scripts in the next order using command line:  
 * mysql -u "User" -p"password" < script_create_schema_test.sql
 * mysql -u "User" -p"password" < script_insert_test.sql  
