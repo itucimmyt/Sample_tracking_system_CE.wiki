@@ -13,13 +13,27 @@ Copyright 2013 International Maize and Wheat Improvement Center.
 
 # Basic Settings
 
+The user can felt free to select the Operation system (Windows or linux).
+
 You should follow the steps to run DNA Sample tracking System:  
 
 1.- Install all tools
 
 2.- Cloning the project command line "git clone https://github.com/itucimmyt/Sample_tracking_system_CE.git"
+
+2.1.- Run the following maven command line in the next order using command line (Location in the project's path in the folder libs):
+
+* mvn install:install-file -Dfile=zcommon-6.5.5.jar -DgroupId=org.zkoss.zk -DartifactId=zcommon -Dversion=6.5.5 -DgeneratePom=true -Dpackaging=jar
+
+* mvn install:install-file -Dfile=zhtml-6.5.5.jar -DgroupId=org.zkoss.zk -DartifactId=zhtml -Dversion=6.5.5 -DgeneratePom=true -Dpackaging=jar
+
+*mvn install:install-file -Dfile=zk-6.5.5.jar -DgroupId=org.zkoss.zk -DartifactId=zk -Dversion=6.5.5 -DgeneratePom=true -Dpackaging=jar
+
+* mvn install:install-file -Dfile=zkplus-6.5.5.jar -DgroupId=org.zkoss.zk -DartifactId=zkplus -Dversion=6.5.5 -DgeneratePom=true -Dpackaging=jar
+
+* mvn install:install-file -Dfile=zul-6.5.5.jar -DgroupId=org.zkoss.zk -DartifactId=zul -Dversion=6.5.5 -DgeneratePom=true -Dpackaging=jar
  
-3.- Create user in mysql for application  
+3.- Create user in mysql for application  with the privileges to create, edit and run stored procedures.
 
 4.- Run the following SQL scripts in the next order using command line (Location in the project's path in the folder DB):  
 * mysql -u "User" -p"password" < script_create_schema_test.sql
