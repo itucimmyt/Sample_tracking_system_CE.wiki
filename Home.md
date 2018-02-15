@@ -27,7 +27,7 @@ You should follow the steps to run DNA Sample tracking System:
 
 * mvn install:install-file -Dfile=zhtml-6.5.5.jar -DgroupId=org.zkoss.zk -DartifactId=zhtml -Dversion=6.5.5 -DgeneratePom=true -Dpackaging=jar
 
-*mvn install:install-file -Dfile=zk-6.5.5.jar -DgroupId=org.zkoss.zk -DartifactId=zk -Dversion=6.5.5 -DgeneratePom=true -Dpackaging=jar
+* mvn install:install-file -Dfile=zk-6.5.5.jar -DgroupId=org.zkoss.zk -DartifactId=zk -Dversion=6.5.5 -DgeneratePom=true -Dpackaging=jar
 
 * mvn install:install-file -Dfile=zkplus-6.5.5.jar -DgroupId=org.zkoss.zk -DartifactId=zkplus -Dversion=6.5.5 -DgeneratePom=true -Dpackaging=jar
 
