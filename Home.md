@@ -35,7 +35,8 @@ You should follow the steps to run DNA Sample tracking System:
  
 3.- Create user in mysql for application  with the privileges to create, edit and run stored procedures.
 
-4.- Run the following SQL scripts in the next order using command line (Located in the project's path in the folder DB):  
+4.- Run the following SQL scripts using the user and password that you created in the next order using command line (Located in the project's path in the folder DB):
+  
 * mysql -u "User" -p"password" < script_create_schema_test.sql
 * mysql -u "User" -p"password" < script_insert_test.sql  
 * mysql -u "User" -p"password" sampletrackingTest < Insert_sampleID.sql
@@ -50,7 +51,7 @@ You should follow the steps to run DNA Sample tracking System:
 
 5.- In the project path type in a command line "mvn compile"
 
-6.- Edit the dataAccess.xml with your mysql credentials
+6.- Edit the "pathProject/src/main/resources/dataAccess.xml" with your mysql credentials
 
 	<property name="url" value="jdbc:mysql://localhost:3306/sampletrackingTest">
 		
@@ -60,7 +61,17 @@ You should follow the steps to run DNA Sample tracking System:
 
 You should modify the properties "username" and "Password". The database schema is assigned by default "sampletrackingTest"  because in the SQL scripts is create that schema. 
  
-7.- Edit config.properties to set up email settings   
+7.- Edit "pathProject/src/main/resources/config.properties" to setting up the  APP:
+
+* mail.smtp.host = host.org
+* mail.smtp.port = 587
+* mail.account.manager = email_manager@cgiar.org
+* mail.account.password = password
+* mail.from.email = email_breeding@cgiar.org
+* mail.recipients.emails.maize = email_breeding@cgiar.org;
+* mail.recipients.emails.wheat = email_breeding@cgiar.org;
+* url.maize.production = http://localhost:8080/dna_sample_trackingm/
+* url.wheat.production = http://localhost:8080/dna_sample_trackingw/
 
 8.- In the project path type in a command line "mvn compile"
 
