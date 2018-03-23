@@ -76,6 +76,11 @@ You should modify the properties "username" and "Password". The database schema 
 8.- In the project path type in a command line "mvn compile"
 
 9.- In the project path type in a command line "$mvn package -DskipTests=true" to generate the WAR file
+
+10.- Go your web browser and type the url: http://localhost:8080/dna_sample_tracking_CE/. Click on the link Login and introduce :
+
+   * user:Administrator
+   * password:Admin2012
    
 **Note**. If you want to use target deploy in the POM.xml you need to configure your application server with the right credentials. If not, only create WAR file and deploy in your application server. **Maize it is the default Crop in the system**. 
 
