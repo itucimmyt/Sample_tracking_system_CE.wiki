@@ -1,3 +1,9 @@
-# Feature list from Release 1.5.3
+# Feature list from Release 1.5.3.
 
-* Integrating with standard BrAPI
+* Integrating with standard BrAPI.
+* Avoiding duplicate random controls.
+* Adding new columns to Intertek report.
+* Setting labels in blank in empty wells.
+* Creating rule to avoid duplicity in the researcher initials.
+* adding ZZ-blank to all different controls and adding query module to filter plate in order ascendant. for Intertek report.
+* Study edition  number of plates have been fixed.
