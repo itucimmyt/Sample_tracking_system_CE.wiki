@@ -1,3 +1,8 @@
+
+ mvn install:install-file -Dfile=target/org.wso2.client.Brapi-Multicrop-1.0.0.jar -DgroupId=org.wso2 -DartifactId=BrAPI -Dversion=1.0.0 -Dpackaging=jar
+
+
+
 # Feature list from Release 1.5.3.
 
 * Integrating with standard BrAPI.
