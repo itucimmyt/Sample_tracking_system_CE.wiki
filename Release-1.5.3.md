@@ -4,6 +4,9 @@
 
 * mvn install:install-file -Dfile=lib/BrAPI-1.0.0.jar -DgroupId=org.wso2 -DartifactId=BrAPI -Dversion=1.0.0 -Dpackaging=jar
 
+The database from DNA project has been modified in the structure and it has more dataset examples for catalogs. 
+
+We suggest to Drop the Schema and run again all scripts to have a new schema clean with more data in the catalogs.
 
 # Feature list from Release 1.5.3.
 
