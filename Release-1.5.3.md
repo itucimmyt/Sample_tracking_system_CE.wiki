@@ -9,7 +9,7 @@ The database from DNA project has been modified in the structure and it has more
 We suggest to Drop the Schema and run again all scripts to have a new schema clean with more data in the catalogs.
 
 # Feature list from Release 1.5.3.
-
+## Functional features
 * Integrating with standard BrAPI.
 * Avoiding duplicate random controls.
 * Adding new columns to Intertek report.
