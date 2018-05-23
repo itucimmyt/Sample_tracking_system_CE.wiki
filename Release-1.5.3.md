@@ -1,6 +1,6 @@
 # Previous settings
 
-Run the following maven command line using command line (Located in the project's path in the folder libs:
+ Run the following maven command line (Located in the project's path in the folder libs):
 
 * mvn install:install-file -Dfile=lib/BrAPI-1.0.0.jar -DgroupId=org.wso2 -DartifactId=BrAPI -Dversion=1.0.0 -Dpackaging=jar
 
