@@ -1,8 +1,8 @@
+# Previous settings
 
 Run the following maven command line using command line (Located in the project's path in the folder libs:
 
- mvn install:install-file -Dfile=target/org.wso2.client.Brapi-Multicrop-1.0.0.jar -DgroupId=org.wso2 -DartifactId=BrAPI -Dversion=1.0.0 -Dpackaging=jar
-
+* mvn install:install-file -Dfile=lib/BrAPI-1.0.0.jar -DgroupId=org.wso2 -DartifactId=BrAPI -Dversion=1.0.0 -Dpackaging=jar
 
 
 # Feature list from Release 1.5.3.
