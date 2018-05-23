@@ -10,7 +10,7 @@ We suggest to Drop the Schema and run again all scripts to have a new schema cle
 
 # Feature list from Release 1.5.3.
 ## Functional features
-* Integrating with standard BrAPI.
+
 * Avoiding duplicate random controls.
 * Adding new columns to Intertek report.
 * Setting labels in blank in empty wells.
@@ -20,10 +20,14 @@ We suggest to Drop the Schema and run again all scripts to have a new schema cle
 * Creating JUnit tests for BrAPI.
 * Updated  setting for email management.
 * Modifying shipping order query. Ascendant sample detail.
-* Test scripts SQL have been fixed.
-* Test has been created for program business.
 * Updated params for dataAccessTest.xml.
 * Sheet details for intertek report  have been updated. 
+
+## Not functional features
+* Integrating with standard BrAPI.
+* Test scripts SQL have been fixed.
+* Test has been created for program business.
 * Integrating DNA project with a server for integration continuous (TFS).
 * Creating generic project name (WAR).
 * Integrating DB scripts to CE project.
+
